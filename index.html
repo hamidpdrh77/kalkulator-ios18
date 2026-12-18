@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Kalkulator iOS 18</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <!-- Ikon Atas -->
+        <div class="top-bar">
+            <button class="icon-btn" title="Riwayat">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15 15"></polyline>
+                </svg>
+            </button>
+            <button class="icon-btn" title="Mode Kalkulator">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                    <line x1="8" y1="6" x2="16" y2="6"></line>
+                    <circle cx="8" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="16" cy="12" r="1"></circle>
+                    <circle cx="8" cy="16" r="1"></circle><circle cx="12" cy="16" r="1"></circle><circle cx="16" cy="16" r="1"></circle>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Layar Dua Baris -->
+        <div class="display-container">
+            <div class="expression" id="expression"></div>
+            <div class="result" id="display">0</div>
+        </div>
+        
+        <!-- Grid Tombol 4x5 -->
+        <div class="buttons">
+            <button class="btn gray" onclick="backspace()">⌫</button>
+            <button class="btn gray" onclick="clearDisplay()">AC</button>
+            <button class="btn gray" onclick="percent()">%</button>
+            <button class="btn orange" onclick="appendOperator('÷')">÷</button>
+
+            <button class="btn dark" onclick="appendNumber('7')">7</button>
+            <button class="btn dark" onclick="appendNumber('8')">8</button>
+            <button class="btn dark" onclick="appendNumber('9')">9</button>
+            <button class="btn orange" onclick="appendOperator('×')">×</button>
+
+            <button class="btn dark" onclick="appendNumber('4')">4</button>
+            <button class="btn dark" onclick="appendNumber('5')">5</button>
+            <button class="btn dark" onclick="appendNumber('6')">6</button>
+            <button class="btn orange" onclick="appendOperator('−')">−</button>
+
+            <button class="btn dark" onclick="appendNumber('1')">1</button>
+            <button class="btn dark" onclick="appendNumber('2')">2</button>
+            <button class="btn dark" onclick="appendNumber('3')">3</button>
+            <button class="btn orange" onclick="appendOperator('+')">+</button>
+
+            <button class="btn dark" onclick="toggleSign()">⁺∕₋</button>
+            <button class="btn dark" onclick="appendNumber('0')">0</button>
+            <button class="btn dark" onclick="appendNumber('.')">.</button>
+            <button class="btn orange" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
